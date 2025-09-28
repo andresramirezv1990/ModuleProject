@@ -1,0 +1,3 @@
+P001;iPhone 11;1250.50
+P002;Samsung A51;850.00
+P003;Xiaomi Note;450.25

@@ -1,0 +1,3 @@
+CC;1023456789;Juan Carlos;Pérez
+CC;1000123456;María;Gómez
+CE;3005007008;Andrés;López
